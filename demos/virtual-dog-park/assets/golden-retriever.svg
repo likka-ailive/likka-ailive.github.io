@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Illustration of a Golden Retriever.">
+  <rect width="240" height="180" fill="#f6efe4"/>
+  <ellipse cx="128" cy="116" rx="62" ry="34" fill="#e0a84a"/>
+  <path d="M176 108c22 8 34 24 30 36-6 4-18 2-28-4" fill="#c9842f"/>
+  <ellipse cx="74" cy="108" rx="30" ry="24" fill="#e8b45a"/>
+  <ellipse cx="64" cy="116" rx="14" ry="10" fill="#f3d7a2"/>
+  <ellipse cx="58" cy="76" rx="12" ry="18" fill="#d3923a" transform="rotate(-12 58 76)"/>
+  <ellipse cx="96" cy="74" rx="12" ry="18" fill="#c9842f" transform="rotate(14 96 74)"/>
+  <circle cx="62" cy="104" r="3" fill="#2a2118"/>
+  <ellipse cx="52" cy="116" rx="5" ry="3" fill="#8a4b24"/>
+  <ellipse cx="92" cy="144" rx="9" ry="6" fill="#c9842f"/>
+  <ellipse cx="156" cy="148" rx="9" ry="6" fill="#c9842f"/>
+</svg>

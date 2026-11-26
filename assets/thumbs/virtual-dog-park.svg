@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b2621"/>
+      <stop offset="65%" stop-color="#2c3e32"/>
+      <stop offset="100%" stop-color="#1f2c22"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="76%" cy="24%" r="48%">
+      <stop offset="0%" stop-color="#e9b47c" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#e9b47c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <rect width="640" height="360" fill="url(#lamp)"/>
+  <path d="M0 268 Q170 232 340 264 T640 250 L640 360 L0 360 Z" fill="#18231b"/>
+  <path d="M0 295 Q220 265 440 292 T640 282 L640 360 L0 360 Z" fill="#121a14"/>
+  <!-- Stylized Dog Silhouette & Warm Collar -->
+  <g transform="translate(230 148)">
+    <ellipse cx="92" cy="126" rx="76" ry="12" fill="#090d0a" opacity="0.55"/>
+    <rect x="40" y="54" width="96" height="52" rx="24" fill="#d9a166"/>
+    <circle cx="136" cy="48" r="28" fill="#e6b67d"/>
+    <ellipse cx="122" cy="54" rx="10" ry="18" fill="#8f5b2d"/>
+    <circle cx="146" cy="44" r="3.6" fill="#14110f"/>
+    <ellipse cx="163" cy="51" rx="6" ry="4.5" fill="#14110f"/>
+    <rect x="52" y="96" width="14" height="30" rx="7" fill="#c78d52"/>
+    <rect x="108" y="96" width="14" height="30" rx="7" fill="#c78d52"/>
+    <path d="M40 66 Q18 48 24 30" fill="none" stroke="#d9a166" stroke-width="10" stroke-linecap="round"/>
+    <rect x="114" y="64" width="26" height="8" rx="4" fill="#c85a32"/>
+  </g>
+  <!-- Minimal UI Progress Pill -->
+  <g transform="translate(36 32)">
+    <rect width="166" height="28" rx="14" fill="#0c0a09" fill-opacity="0.65" stroke="#efe7da" stroke-opacity="0.2"/>
+    <circle cx="16" cy="14" r="4" fill="#4cc38a"/>
+    <text x="28" y="18" fill="#efe7da" font-family="monospace" font-size="11" letter-spacing="1">PLAYABLE DEMO ↗</text>
+  </g>
+  <g transform="translate(36 312)">
+    <rect width="180" height="6" rx="3" fill="#efe7da" fill-opacity="0.16"/>
+    <rect width="132" height="6" rx="3" fill="#e9b47c"/>
+  </g>
+</svg>

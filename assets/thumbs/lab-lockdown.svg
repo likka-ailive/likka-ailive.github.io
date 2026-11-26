@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <radialGradient id="g" cx="72%" cy="28%" r="60%">
+      <stop offset="0%" stop-color="#e9b47c" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0c0a09" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="#110f0d"/>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <rect x="44" y="38" width="552" height="284" rx="12" fill="#171412" stroke="#efe7da" stroke-opacity="0.14"/>
+  <circle cx="68" cy="60" r="5" fill="#e9b47c" opacity="0.7"/>
+  <circle cx="86" cy="60" r="5" fill="#efe7da" opacity="0.25"/>
+  <circle cx="104" cy="60" r="5" fill="#efe7da" opacity="0.25"/>
+  <line x1="44" y1="80" x2="596" y2="80" stroke="#efe7da" stroke-opacity="0.1"/>
+  <text x="68" y="114" fill="#e9b47c" font-family="monospace" font-size="13" letter-spacing="1.5">LAB LOCKDOWN · 5 TURNS LEFT</text>
+  <text x="68" y="148" fill="#efe7da" font-family="monospace" font-size="14" opacity="0.9">&gt; lights</text>
+  <text x="68" y="176" fill="#a89f93" font-family="monospace" font-size="13">Night Guard: The overhead fluorescents hum to life.</text>
+  <text x="68" y="210" fill="#efe7da" font-family="monospace" font-size="14" opacity="0.9">&gt; take key</text>
+  <text x="68" y="238" fill="#a89f93" font-family="monospace" font-size="13">Night Guard: Brass lab key acquired. Door awaits.</text>
+  <text x="68" y="274" fill="#e9b47c" font-family="monospace" font-size="14">&gt; open door_</text>
+  <rect x="440" y="102" width="128" height="34" rx="6" fill="#0c0a09" stroke="#e9b47c" stroke-opacity="0.4"/>
+  <text x="458" y="124" fill="#e9b47c" font-family="monospace" font-size="12">KEY: YES</text>
+</svg>

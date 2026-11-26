@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LIKKA // NEON Character Reveal (Pure JS)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      background: #06070c;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    canvas#stage {
+      width: 100vw;
+      height: 100vh;
+      object-fit: contain;
+      display: block;
+      background: #06070c;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="stage" width="1920" height="1080"></canvas>
+  <script src="./app.js"></script>
+  <script>
+    // When opened directly in a normal browser (not headless video.mjs),
+    // auto-play in a smooth 24fps-quantized loop for live preview.
+    if (!location.search.includes("capture")) {
+      let start = performance.now();
+      function loop(now) {
+        const elapsed = ((now - start) / 1000) % window.DUR;
+        const q = Math.floor(elapsed * 24) / 24;
+        window.render(q);
+        requestAnimationFrame(loop);
+      }
+      requestAnimationFrame(loop);
+    }
+  </script>
+</body>
+</html>

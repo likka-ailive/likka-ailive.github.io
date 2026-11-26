@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-label="Illustration of a Poodle.">
+  <rect width="240" height="180" fill="#f6efe4"/>
+  <circle cx="150" cy="116" r="28" fill="#f7f4ef"/>
+  <circle cx="176" cy="124" r="14" fill="#f7f4ef"/>
+  <circle cx="188" cy="112" r="8" fill="#efeae2"/>
+  <circle cx="86" cy="108" r="24" fill="#f7f4ef"/>
+  <circle cx="70" cy="78" r="14" fill="#efeae2"/>
+  <circle cx="98" cy="76" r="12" fill="#f7f4ef"/>
+  <circle cx="78" cy="96" r="10" fill="#e7e0d6"/>
+  <circle cx="64" cy="112" r="8" fill="#efeae2"/>
+  <circle cx="58" cy="104" r="3" fill="#2a2118"/>
+  <ellipse cx="50" cy="114" rx="5" ry="3" fill="#c9a48a"/>
+  <circle cx="104" cy="146" r="10" fill="#efeae2"/>
+  <circle cx="148" cy="150" r="10" fill="#efeae2"/>
+</svg>

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Likka (@likka_ailive) — The Workbench</title>
+  <meta name="description" content="Likka — CUHKSZ student, hands-on AI tools, code-driven AIGC films &amp; interactive builds (@likka_ailive)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Noto+Serif+SC:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=4" />
+</head>
+<body>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- OPUSCAR-Inspired Hairline Topbar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-wordmark">LIKKA</span>
+        <span class="brand-sub" data-i18n="brandSub">The Workbench</span>
+      </a>
+
+      <span class="topbar-rule" aria-hidden="true"></span>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about" data-i18n="navAbout">关于我</a>
+        <a href="#showcase" data-i18n="navWork">作品画廊</a>
+        <a href="#interact" data-i18n="navInteract">交互问答</a>
+        <a href="https://x.com/likka_ailive" target="_blank" rel="noopener noreferrer" class="mono">X ↗</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <span class="clock mono" id="szClock" title="Shenzhen Local Time">--:--</span>
+        <button class="pill-btn mono" id="langToggle" type="button" aria-label="Switch language">EN</button>
+        <button class="pill-btn" id="themeToggle" type="button" aria-label="Toggle color theme">
+          <span id="themeIcon">☀</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Bleed Atmospheric Darkroom Hero -->
+  <section id="top" class="hero-stage" aria-label="Introduction">
+    <div class="hero-backdrop" aria-hidden="true">
+      <img src="assets/bg/hero-lamp.jpg" alt="" class="hero-photo" />
+      <div class="hero-scrim"></div>
+      <div class="hero-grain"></div>
+    </div>
+
+    <div id="about" class="container hero-grid">
+      <div class="hero-left hero-stagger" style="--stagger: 0">
+        <div class="eyebrow mono">
+          <span class="status-pulse"></span>
+          <span id="heroSchool">香港中文大学（深圳）· CUHKSZ</span>
+          <span class="eyebrow-sep">——</span>
+          <span>@likka_ailive</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span data-i18n="heroGreeting">你好，我是</span>
+          <em>Likka</em>.
+        </h1>
+
+        <div class="role-row">
+          <span class="role-prefix mono" data-i18n="rolePrefix">当前 /</span>
+          <span class="role-rotator" id="roleRotator" aria-live="polite">AIGC 玩家</span>
+        </div>
+
+        <p class="hero-tagline" id="heroTagline"></p>
+        <p class="hero-bio" id="heroBio"></p>
+
+        <div class="hero-cta">
+          <a class="btn-primary" href="#showcase" data-i18n="ctaExplore">进入作品工作台 ↓</a>
+          <a class="btn-ghost" href="#interact" data-i18n="ctaAsk">和我的 AI 助手聊聊</a>
+          <a class="btn-ghost mono" href="https://x.com/likka_ailive" target="_blank" rel="noopener noreferrer">@likka_ailive ↗</a>
+        </div>
+      </div>
+
+      <!-- OPUSCAR-Inspired Dotted Catalogue TOC + Compact Skills -->
+      <aside class="hero-right hero-stagger" style="--stagger: 1">
+        <div class="toc-panel">
+          <div class="card-label mono" data-i18n="tocLabel">CATALOGUE · 作品索引</div>
+          <ul class="toc-list" id="tocList"></ul>
+        </div>
+
+        <div class="skills-panel">
+          <div class="card-label mono" data-i18n="skillsLabel">CORE STACK · 工具与技能</div>
+          <ul class="skills-list" id="skillsList"></ul>
+          <p class="stat-note" id="gmailDisplay"></p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- OPUSCAR-Inspired 16:9 Thumbnail + Hyperlink Showcase -->
+    <section id="showcase" class="showcase-section reveal">
+      <div class="section-head">
+        <div>
+          <div class="station-eyebrow mono" id="stationEyebrow">INDEX 00 / 14 —— ALL WORKS</div>
+          <h2 class="section-title" data-i18n="showcaseTitle">原创视频、AI 攻略与可玩工程</h2>
+          <p class="section-lead" data-i18n="showcaseLead">每张 16:9 缩略图均可点击查看详情；带 ↗ 标记的作品支持一键直达 X 原视频或在线试玩。</p>
+        </div>
+
+        <div class="search-wrap">
+          <input
+            type="search"
+            id="searchInput"
+            class="search-input"
+            maxlength="40"
+            placeholder="搜索视频、项目或关键词..."
+            aria-label="Search works and demos"
+          />
+          <button type="button" id="clearSearchBtn" class="clear-btn" hidden aria-label="Clear search">✕</button>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Filter items by category">
+        <button class="filter-btn active" data-filter="all" type="button" data-i18n="filterAll">全部</button>
+        <button class="filter-btn" data-filter="video" type="button" data-i18n="filterVideo">X 原创视频</button>
+        <button class="filter-btn" data-filter="playbook" type="button" data-i18n="filterPlaybook">AI 攻略</button>
+        <button class="filter-btn" data-filter="demo" type="button" data-i18n="filterDemo">可玩网页与工程</button>
+        <button class="filter-btn" data-filter="interest" type="button" data-i18n="filterInterest">摄影与历史</button>
+        <span class="result-count mono" id="resultCount"></span>
+      </div>
+
+      <div class="thumb-grid" id="showcaseGrid"></div>
+
+      <div class="empty-state surface-panel" id="emptyState" hidden>
+        <p class="empty-title" id="emptyTitle"></p>
+        <p class="empty-desc" id="emptyDesc"></p>
+        <button class="btn-primary" id="resetFilterBtn" type="button" data-i18n="resetFilter">重置筛选</button>
+      </div>
+
+      <!-- OPUSCAR-Inspired Minimal Bottom Index Ruler -->
+      <div class="workbench-ruler" id="workbenchRuler" aria-label="Category index ruler"></div>
+    </section>
+
+    <!-- Interactive Assistant + Validated Contact Form -->
+    <section id="interact" class="interact-section reveal">
+      <article class="bento-card assistant-card">
+        <div class="card-label mono" data-i18n="assistantEyebrow">NO-API INTERACTIVE ASSISTANT</div>
+        <h2 class="section-title-sm" data-i18n="assistantTitle">关于 Likka 的交互问答</h2>
+        <p class="muted-text" data-i18n="assistantDesc">无需付费 API，点击下方问题或输入关键词（如：视频、可玩、学校、摄影、历史），即可流式回复。</p>
+
+        <div class="preset-chips" id="presetChips"></div>
+
+        <div class="chat-log" id="chatLog" aria-live="polite"></div>
+
+        <form class="chat-form" id="chatForm" novalidate>
+          <input
+            type="text"
+            id="chatInput"
+            class="chat-input"
+            maxlength="80"
+            placeholder="输入想问的问题，例如：你拍过哪些 AI 视频？"
+            aria-label="Ask a question about Likka"
+          />
+          <button type="submit" class="btn-primary" data-i18n="sendBtn">发送</button>
+        </form>
+        <p class="field-feedback" id="chatFeedback" aria-live="polite"></p>
+      </article>
+
+      <article class="bento-card contact-card">
+        <div class="card-label mono" data-i18n="contactEyebrow">GUESTBOOK &amp; CONTACT</div>
+        <h2 class="section-title-sm" data-i18n="contactTitle">留言与联系（带输入校验）</h2>
+        <p class="muted-text" data-i18n="contactDesc">欢迎交流 AI 视频工作流、摄影或课程项目。表单包含完整的前端输入校验（空值、邮箱格式与字数检查）。</p>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <label class="field-label">
+            <span data-i18n="labelName">你的称呼</span>
+            <input type="text" id="contactName" class="form-input" maxlength="30" placeholder="例如：Alex" required />
+          </label>
+
+          <label class="field-label">
+            <span data-i18n="labelEmail">你的邮箱（Gmail 等）</span>
+            <input type="email" id="contactEmail" class="form-input" maxlength="60" placeholder="name@gmail.com" required />
+          </label>
+
+          <label class="field-label">
+            <span data-i18n="labelMsg">留言内容</span>
+            <textarea id="contactMsg" class="form-input form-textarea" rows="3" maxlength="300" placeholder="想聊点什么？（至少 5 个字）" required></textarea>
+          </label>
+
+          <button type="submit" class="btn-primary" data-i18n="submitMsg">提交留言</button>
+          <p class="field-feedback" id="contactFeedback" aria-live="polite"></p>
+        </form>
+
+        <div class="saved-notes" id="savedNotesWrap" hidden>
+          <div class="card-label mono" data-i18n="recentNotes">本机已保存留言（localStorage）</div>
+          <ul id="savedNotesList" class="notes-list"></ul>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>© 2026 Likka (<a href="https://x.com/likka_ailive" target="_blank" rel="noopener noreferrer">@likka_ailive</a>) · CUHKSZ</span>
+    <span class="mono" data-i18n="footerNote">AIE1101 Final Project · Open-license photography (Unsplash &amp; Wikimedia CC)</span>
+  </footer>
+
+  <!-- 16:9 Work Preview Modal -->
+  <div class="modal-backdrop" id="detailModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel surface-panel">
+      <div class="modal-media">
+        <img id="modalThumb" src="" alt="" />
+        <button type="button" class="pill-btn modal-close" id="closeModalBtn" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-meta mono" id="modalBadge"></div>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-desc" id="modalDetails"></p>
+        <div class="modal-tags" id="modalTags"></div>
+        <div class="modal-actions" id="modalActions"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js?v=5"></script>
+  <script src="app.js?v=4"></script>
+</body>
+</html>

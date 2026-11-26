@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Virtual Dog Park</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="banner">
+    <p class="eyebrow">AIE1101 lab</p>
+    <h1>Virtual Dog Park</h1>
+    <p class="welcome">
+      Welcome. Start with the encyclopedia and learn how three common breeds
+      differ in size, personality, and everyday care.
+    </p>
+  </header>
+
+  <main>
+    <section class="encyclopedia" aria-labelledby="encyclopedia-title">
+      <h2 id="encyclopedia-title">Dog Encyclopedia</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/beagle.svg" alt="Illustration of a Beagle.">
+          <h3>Beagle</h3>
+          <ul>
+            <li><strong>Size:</strong> Small to medium, with short legs and long floppy ears.</li>
+            <li><strong>Personality:</strong> Curious, friendly, and eager to follow an interesting scent.</li>
+            <li><strong>Everyday care:</strong> Daily walks, a check of those long ears, and a secure gate so a scent does not lead them off.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <img src="assets/golden-retriever.svg" alt="Illustration of a Golden Retriever.">
+          <h3>Golden Retriever</h3>
+          <ul>
+            <li><strong>Size:</strong> Large and sturdy, with a feathered tail and a soft coat.</li>
+            <li><strong>Personality:</strong> Gentle, patient, and happy to stay close to people.</li>
+            <li><strong>Everyday care:</strong> Brushing a few times a week, a long daily walk, and company, because they dislike being left alone for too long.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <img src="assets/poodle.svg" alt="Illustration of a Poodle.">
+          <h3>Poodle</h3>
+          <ul>
+            <li><strong>Size:</strong> Comes in toy, miniature, and standard sizes. The coat is curly rather than straight.</li>
+            <li><strong>Personality:</strong> Alert, lively, and quick to learn a new game.</li>
+            <li><strong>Everyday care:</strong> Regular clipping, exercise matched to their size, and short training sessions they can enjoy.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="kennel" aria-labelledby="kennel-title">
+      <h2 id="kennel-title">My Virtual Dog</h2>
+      <form id="adopt-form">
+        <div class="field">
+          <label for="breed">Breed</label>
+          <select id="breed">
+            <option>Beagle</option>
+            <option>Golden Retriever</option>
+            <option>Poodle</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="dog-name">Dog name</label>
+          <input id="dog-name" type="text" maxlength="20" autocomplete="off">
+        </div>
+        <button type="submit">Adopt</button>
+        <p id="name-message" class="message" role="status"></p>
+      </form>
+
+      <div id="dog-panel" class="dog-panel" hidden>
+        <img id="dog-illustration" alt="">
+        <p id="growth-caption" class="growth-caption"></p>
+        <div class="growth-track" aria-hidden="true">
+          <div id="growth-bar" class="growth-bar"></div>
+        </div>
+        <dl class="stats">
+          <div>
+            <dt>Name</dt>
+            <dd id="stat-name"></dd>
+          </div>
+          <div>
+            <dt>Breed</dt>
+            <dd id="stat-breed"></dd>
+          </div>
+          <div>
+            <dt>Day</dt>
+            <dd id="stat-day"></dd>
+          </div>
+          <div>
+            <dt>Growth stage</dt>
+            <dd id="stat-stage"></dd>
+          </div>
+          <div>
+            <dt>Happiness</dt>
+            <dd id="stat-happiness"></dd>
+          </div>
+        </dl>
+        <div class="actions">
+          <button type="button" id="feed-button">Feed</button>
+          <button type="button" id="play-button">Play</button>
+          <button type="button" id="next-day-button">Next Day</button>
+          <button type="button" id="start-over-button">Start Over</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>These pictures are simple illustrations made for this project.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
