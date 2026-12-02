@@ -207,6 +207,27 @@ window.LIKKA_DATA = {
       linkType: "x"
     },
     {
+      id: "silicon-coast",
+      category: "demo",
+      thumb: "assets/thumbs/silicon-coast.jpg",
+      cornerTag: { zh: "Three.js · 3D", en: "LIVE 3D" },
+      title: { zh: "Silicon Coast // 4 Years · 3D 过山车", en: "Silicon Coast // 4 Years (3D Coaster)" },
+      subtitle: { zh: "Three.js + Codex · 第一人称交互 3D", en: "Three.js + Codex · Interactive 3D Ride" },
+      metric: "PLAY ↗",
+      year: "2026.12",
+      summary: {
+        zh: "为纪念 ChatGPT 四周年（2022—2026）打造的 Three.js 第一人称 3D 过山车：贯穿五幕行业名场面、360° 垂直回环、电子合成器配乐与海湾烟花终章。",
+        en: "First-person Three.js 3D rollercoaster celebrating 4 years of ChatGPT (2022–2026): 5 story acts, a 360° vertical loop, custom synthwave OST, and a bay fireworks finale."
+      },
+      details: {
+        zh: "使用 Three.js + Vite + Codex 打造的 48 秒互动 3D 网页作品，已完整内置于 demos/silicon-coast/。涵盖从黄昏金门大桥起步、Azure 垂直回环、GPT-4o 声波球体、熔融 GPU 机柜峡谷到撞碎配额关卡的烟花展望台，支持进度条拖拽、配乐与镜头震动开关。",
+        en: "A 48-second interactive Three.js experience built with Codex and bundled in demos/silicon-coast/. Ride from Golden Gate twilight through the 360° Azure loop, GPT-4o voice orb, molten GPU canyon, and holographic limit barriers to the fireworks overlook—with timeline scrubbing, soundtrack, and camera-shake toggles."
+      },
+      tags: ["Three.js", "3D", "Codex"],
+      link: "demos/silicon-coast/index.html",
+      linkType: "demo"
+    },
+    {
       id: "arctic-christmas",
       category: "demo",
       thumb: "assets/thumbs/arctic-christmas.png",
@@ -387,8 +408,8 @@ window.LIKKA_DATA = {
       id: "demos",
       label: { zh: "有哪些能直接玩的？", en: "Playable demos?" },
       answer: {
-        zh: "本站直接内置了 5 个可在浏览器实时运行的 HTML 作品：《北极 · 圣诞前夜》WebGL 互动像素雪夜、《LIKKA // NEON》纯 JS 24fps 动效、《13 镜 NEON 预告片》Canvas 版，以及 AIE1101 的《Midterm Bird》和《Virtual Dog Park》！点右上角 ↗ 就能直接体验。",
-        en: "Five live runnable HTML builds are bundled right inside this site: Arctic Christmas Eve (WebGL scene), LIKKA // NEON (41KB pure-JS animation), the 13-cut NEON Canvas trailer, Midterm Bird, and Virtual Dog Park! Click ↗ on any card to launch."
+        zh: "本站直接内置了 6 个可在浏览器实时运行的 HTML 作品：《Silicon Coast // 4 Years》Three.js 3D 过山车、《北极 · 圣诞前夜》WebGL 互动像素雪夜、《LIKKA // NEON》纯 JS 24fps 动效、《13 镜 NEON 预告片》Canvas 版，以及 AIE1101 的《Midterm Bird》和《Virtual Dog Park》！点右上角 ↗ 就能直接体验。",
+        en: "Six live runnable HTML builds are bundled right inside this site: Silicon Coast // 4 Years (Three.js 3D rollercoaster), Arctic Christmas Eve (WebGL scene), LIKKA // NEON (41KB pure-JS animation), the 13-cut NEON Canvas trailer, Midterm Bird, and Virtual Dog Park! Click ↗ on any card to launch."
       }
     },
     {

@@ -436,7 +436,7 @@
     if (/video|film|promo|gemini|neon|midway|claude|视频|短片|宣传片|动画/.test(q)) {
       return data.qaPresets.find((x) => x.id === "videos").answer[lang];
     }
-    if (/play|demo|game|bird|dog|html|可玩|游戏|试玩|网页/.test(q)) {
+    if (/play|demo|game|bird|dog|html|3d|three|coaster|可玩|游戏|试玩|网页|过山车/.test(q)) {
       return data.qaPresets.find((x) => x.id === "demos").answer[lang];
     }
     if (/photo|history|hobby|interest|摄影|历史|兴趣|爱好/.test(q)) {
