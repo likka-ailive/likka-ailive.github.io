@@ -1545,6 +1545,10 @@ body.theater-open .page-shell {
   display: block;
 }
 
+.modal-media [hidden] {
+  display: none !important;
+}
+
 .modal-media img {
   object-fit: cover;
 }
