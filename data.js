@@ -25,11 +25,13 @@ window.LIKKA_DATA = {
     gmailAddress: ""
   },
 
+  featuredDeck: ["silicon-coast", "arctic-christmas", "gemini4-promo", "likka-neon-reveal"],
+
   skills: [
     { name: { zh: "前沿模型实测", en: "Frontier LLMs" }, detail: "Gemini 4 · Claude · GPT · DeepSeek" },
     { name: { zh: "Agent 与代码视频", en: "Agent & Code Film" }, detail: "Antigravity · OpenMotion · HTML5 Canvas" },
     { name: { zh: "AIGC 创作流", en: "AIGC Pipelines" }, detail: "GrokBot · Omni Video · GPT Image 2.6" },
-    { name: { zh: "Web & Python 原型", en: "Web & Python" }, detail: "HTML/CSS/JS · Streamlit · SQLite" }
+    { name: { zh: "Web & 3D 原型", en: "Web & 3D Builds" }, detail: "Three.js · WebGL2 · Python · SQLite" }
   ],
 
   categories: [
@@ -117,7 +119,7 @@ window.LIKKA_DATA = {
         en: "15s 13-hard-cut kinetic trailer (real rendered frame as cover): 132 BPM beat-synced zooms, impact frames, and live runnable HTML5 Canvas demo."
       },
       details: {
-        zh: "以暖调潮流平面设计风格复刻 NEON 预告片（封面取自本项目实拍关键帧 t_1.45.jpg），全程由 HTML5 Canvas + Python 自动渲染出片（X 播放 4,188）。本站已内置完整可运行的 HTML5 Canvas 版本，可直接在线播放 24fps 实时动画！",
+        zh: "以暖调潮流平面设计风格复刻 NEON 预告片（封面取自本项目实拍关键帧 t_1.45.jpg），全程由 HTML5 Canvas + Python 自动渲染出片（X 播放 4,188）。本站已内置完整可运行的 HTML5 Canvas 版本，可直接站内实时播放 24fps 动画！",
         en: "Warm graphic-design trailer remake automated with HTML5 Canvas + Python (4,188 views on X; cover is the real t_1.45.jpg keyframe). Full runnable HTML5 Canvas version is bundled right inside this site!"
       },
       tags: ["HTML5 Canvas", "Real Keyframe", "Playable"],
@@ -241,7 +243,7 @@ window.LIKKA_DATA = {
         en: "1.4MB self-contained WebGL pixel-art village under moonlight—elf workshop, lit Christmas tree, reindeer sleigh, and interactive sound toggle."
       },
       details: {
-        zh: "来自本地 Codex 工作区的单文件 HTML 作品，已完整内置于 demos/arctic-christmas/。零外部图片或音频依赖，点击即可在浏览器中实时渲染月光北极雪夜与音乐。",
+        zh: "来自本地 Codex 工作区的单文件 HTML 作品，已完整内置于 demos/arctic-christmas/。零外部图片或音频依赖，点击即可在站内实时渲染月光北极雪夜与音乐。",
         en: "Single-file HTML creation from my local Codex workspace, bundled in demos/arctic-christmas/. Renders a live moonlit Arctic pixel village with built-in audio toggle."
       },
       tags: ["Single HTML", "WebGL", "Codex"],
@@ -262,7 +264,7 @@ window.LIKKA_DATA = {
         en: "Cover is a real rendered frame: 41KB pure JS + HTML5 Canvas animating 13 cuts of character reveal and overdrive neon streaks in real time."
       },
       details: {
-        zh: "来自本地 Codex 视频移植实验，已完整内置于 demos/likka-neon-reveal/。不加载任何外部图片或视频，点击即可在浏览器里以 24fps 循环播放完整纯代码动效。",
+        zh: "来自本地 Codex 视频移植实验，已完整内置于 demos/likka-neon-reveal/。不加载任何外部图片或视频，点击即可在站内剧场以 24fps 循环播放完整纯代码动效。",
         en: "From my local Codex motion-code experiments, bundled in demos/likka-neon-reveal/. Zero external images—runs a live 24fps 13-cut animation purely in JavaScript."
       },
       tags: ["Pure JS", "HTML5 Canvas", "Codex"],
@@ -283,8 +285,8 @@ window.LIKKA_DATA = {
         en: "Campus-themed HTML5 Canvas Flappy Bird featuring Exam Mode, day/night cycles, moving pipes, and unlockable skins."
       },
       details: {
-        zh: "已完整内置于本站 demos/midterm-bird/，点击链接即可直接在浏览器中试玩：按空格或点击屏幕起飞，2 分解锁自定义皮肤，每 10 分切换昼夜，15 分后开启上下移动管道挑战。",
-        en: "Bundled directly inside demos/midterm-bird/ so visitors can play immediately in the browser: Space/tap to flap, unlock custom skin at score 2, day/night switch every 10 points, and moving pipes past 15."
+        zh: "已完整内置于本站 demos/midterm-bird/，点击即可在站内剧场试玩：按空格或点击屏幕起飞，2 分解锁自定义皮肤，每 10 分切换昼夜，15 分后开启上下移动管道挑战。",
+        en: "Bundled directly inside demos/midterm-bird/ so visitors can play immediately: Space/tap to flap, unlock custom skin at score 2, day/night switch every 10 points, and moving pipes past 15."
       },
       tags: ["Playable", "HTML5 Canvas", "AIE1101"],
       link: "demos/midterm-bird/index.html",
@@ -304,7 +306,7 @@ window.LIKKA_DATA = {
         en: "Pure web app with breed encyclopedia, dog adoption, 3-stage growth mechanics, and localStorage save state."
       },
       details: {
-        zh: "已完整内置于本站 demos/virtual-dog-park/，点击链接即可直接体验：浏览比格犬/金毛/贵宾犬资料，领养专属小狗并保存成长进度。",
+        zh: "已完整内置于本站 demos/virtual-dog-park/，点击即可在站内直接体验：浏览比格犬/金毛/贵宾犬资料，领养专属小狗并保存成长进度。",
         en: "Bundled directly inside demos/virtual-dog-park/ for instant play: browse SVG breed illustrations, adopt and name a dog, and grow it from Puppy to Adult."
       },
       tags: ["Playable", "localStorage", "AIE1101"],
@@ -391,6 +393,14 @@ window.LIKKA_DATA = {
     {
       id: "who",
       label: { zh: "你是谁？", en: "Who is Likka?" },
+      thoughtTrace: {
+        zh: "检索身份卡片 → CUHKSZ · @likka_ailive · AI & AIGC 实操者",
+        en: "Routing intent → Matched profile: CUHKSZ · @likka_ailive"
+      },
+      thoughtSummary: {
+        zh: "已读取 · 个人身份档案",
+        en: "Thought · Profile Identity"
+      },
       answer: {
         zh: "我是 Likka（@likka_ailive），CUHKSZ 在读学生。平时专注前沿 AI 模型实测、Agent 工作流和代码驱动的 AIGC 短片创作，同时热爱摄影和历史。",
         en: "I'm Likka (@likka_ailive), a student at CUHKSZ in Shenzhen. I focus on frontier AI model testing, Agent workflows, and code-driven AIGC short films—alongside photography and history."
@@ -399,6 +409,14 @@ window.LIKKA_DATA = {
     {
       id: "videos",
       label: { zh: "你拍过哪些 AI 视频？", en: "Your original AI films?" },
+      thoughtTrace: {
+        zh: "检索原创影像索引 → 命中 6 支 X 原创影片与代码短片",
+        en: "Routing intent → Matched 6 original X films & Canvas reels"
+      },
+      thoughtSummary: {
+        zh: "已检索 · 6 支原创视频",
+        en: "Thought · 6 Original Films"
+      },
       answer: {
         zh: "我在 X 发过不少原创代码/AIGC 视频：比如 1.5 万+ 播放的《Gemini 4 概念宣传片》、97 秒电视新闻包装《AI 行业 58 天复盘》、零素材纯代码 66 秒单 HTML 动画，还有用 GrokBot 做的《1942 中途岛海战》历史短片！点击上方缩略图就能直达观看。",
         en: "I've shared several original code & AIGC films on X: a 60s Gemini 4 Concept Promo (15.1K+ views), a 97s broadcast AI recap, a 66s zero-asset single-HTML film, and a 1942 Battle of Midway historical short via GrokBot. Click any thumbnail above to watch!"
@@ -407,18 +425,43 @@ window.LIKKA_DATA = {
     {
       id: "demos",
       label: { zh: "有哪些能直接玩的？", en: "Playable demos?" },
+      thoughtTrace: {
+        zh: "扫描内置剧场清单 → 6 个站内实时可运行 3D / WebGL / HTML5 作品",
+        en: "Scanning bundled theater → 6 live 3D / WebGL / HTML5 builds"
+      },
+      thoughtSummary: {
+        zh: "已定位 · 6 个站内可玩工程",
+        en: "Thought · 6 Live Demos"
+      },
       answer: {
-        zh: "本站直接内置了 6 个可在浏览器实时运行的 HTML 作品：《Silicon Coast // 4 Years》Three.js 3D 过山车、《北极 · 圣诞前夜》WebGL 互动像素雪夜、《LIKKA // NEON》纯 JS 24fps 动效、《13 镜 NEON 预告片》Canvas 版，以及 AIE1101 的《Midterm Bird》和《Virtual Dog Park》！点右上角 ↗ 就能直接体验。",
-        en: "Six live runnable HTML builds are bundled right inside this site: Silicon Coast // 4 Years (Three.js 3D rollercoaster), Arctic Christmas Eve (WebGL scene), LIKKA // NEON (41KB pure-JS animation), the 13-cut NEON Canvas trailer, Midterm Bird, and Virtual Dog Park! Click ↗ on any card to launch."
+        zh: "本站直接内置了 6 个可在剧场里实时运行的 HTML/3D 作品：《Silicon Coast // 4 Years》Three.js 3D 过山车、《北极 · 圣诞前夜》WebGL 互动像素雪夜、《LIKKA // NEON》纯 JS 24fps 动效、《13 镜 NEON 预告片》Canvas 版，以及 AIE1101 的《Midterm Bird》和《Virtual Dog Park》！点击任意一张就能直接在弹窗银幕里开玩。",
+        en: "Six live runnable builds are bundled directly inside this site's theater: Silicon Coast // 4 Years (Three.js 3D rollercoaster), Arctic Christmas Eve (WebGL scene), LIKKA // NEON (41KB pure-JS animation), the 13-cut NEON Canvas trailer, Midterm Bird, and Virtual Dog Park! Click any card to play right inside the page."
       }
     },
     {
       id: "hobbies",
       label: { zh: "摄影和历史怎么和 AI 结合？", en: "Photo, history & AI?" },
+      thoughtTrace: {
+        zh: "关联视觉美学与人文视角 → 光影构图 × 历史长周期",
+        en: "Connecting aesthetics & humanities → Light framing × Long-horizon lens"
+      },
+      thoughtSummary: {
+        zh: "已关联 · 摄影与历史视角",
+        en: "Thought · Photo & History"
+      },
       answer: {
         zh: "摄影帮我建立对光影、镜头语言和克制配色的直觉（直接用在 AIGC 分镜和这个暗房风网页里）；历史让我喜欢用长周期视角观察 AI 浪潮，也催生了我的历史题材 AI 短片系列。",
         en: "Photography shapes my eye for lighting, framing, and restrained palettes—seen in both my AIGC films and this darkroom-style site—while history inspires my historical AI short-film series."
       }
     }
-  ]
+  ],
+
+  fallbackTrace: {
+    zh: "检索全站 17 件作品与个人资料库 → 生成引导回复",
+    en: "Searching 17 works & profile index → Composing overview"
+  },
+  fallbackSummary: {
+    zh: "已匹配 · 全站知识库",
+    en: "Thought · Site Index"
+  }
 };
